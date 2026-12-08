@@ -1,0 +1,6 @@
+{
+  "name": "SRI College of Pharmacy and Polytechnic",
+  "description": "Official digital platform for S.R.I. Educational Institutions managed by Vandavasi Sambuvarayar Educational Trust (Est. 1998) — S.R.I. College of Pharmacy, S.R.I. College of Polytechnic, and S.R.I. International Matric Higher Secondary School in Vandavasi, Tamil Nadu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
